@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/cullymason/Library/Application Support/Herd/bin/php84",
+            "args": [
+                "/Users/cullymason/Code/Programodo/locking-poc/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
